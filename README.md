@@ -25,7 +25,7 @@ American spelling is the default; British spelling is kept when the author or ve
 Personal (all projects):
 
 ```bash
-git clone https://github.com/AiMl-hub/scientific-writing.git /tmp/sw
+git clone https://github.com/AiMl-hub/scientific-writing-claude-skill.git /tmp/sw
 mkdir -p ~/.claude/skills
 cp -r /tmp/sw/scientific-writing ~/.claude/skills/
 ```

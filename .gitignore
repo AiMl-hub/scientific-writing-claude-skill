@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# LaTeX build artifacts (PDFs are tracked: the templates ship reference copies)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*-crop.pdf
