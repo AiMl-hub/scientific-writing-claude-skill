@@ -201,25 +201,25 @@ ICML requires a Broader Impact Statement at the end of the paper, before referen
 
 ## ICLR Requirements
 
-### LLM Disclosure Policy (New for 2026)
+### AI Use Statement (Mandatory for 2027)
 
-ICLR has a specific LLM disclosure requirement:
+Every ICLR 2027 paper must include an "AI use statement" section. It is at most 1 page and does not count toward the page limit. AI use is also reported in the submission form. The example document in `templates/iclr2027/` has boilerplate text. Full policy: [ICLR 2027 AI Policy for Authors](https://iclr.cc/Conferences/2027/AIPolicyForAuthors).
 
-> "If LLMs played a significant role in research ideation and/or writing to the extent that they could be regarded as a contributor, authors must describe their precise role in a separate appendix section."
+**Disclosure required**, for example:
+- Proposing or refining hypotheses; designing methodology or experiments
+- Formulating or proving mathematical claims
+- Implementing methods
+- Generating synthetic data; cleaning or reformatting datasets
+- Interpreting results
+- Translation
 
-**When disclosure is required:**
-- LLM used for significant research ideation
-- LLM used for substantial writing
-- LLM could be considered a contributor
+**Disclosure recommended**, for example:
+- Drafting or editing the paper
+- Creating or editing code or figures
+- Searching for or summarizing literature
+- Brainstorming
 
-**When disclosure is NOT required:**
-- Grammar checking
-- Minor editing assistance
-- Code completion tools
-
-**Consequences of non-disclosure:**
-- Desk rejection
-- Potential post-publication issues
+State which required tasks used AI, which did not, and how the authors checked the output.
 
 ### ICLR Specific Requirements
 
@@ -337,12 +337,12 @@ If applicable:
 
 | Conference | Main Content | References | Appendix |
 |------------|-------------|------------|----------|
-| NeurIPS 2025 | 9 pages | Unlimited | Unlimited (checklist separate) |
+| NeurIPS 2026 | 9 pages (+1 camera) | Unlimited | Unlimited (checklist separate) |
 | ICML 2026 | 8 pages (+1 camera) | Unlimited | Unlimited |
-| ICLR 2026 | 9 pages (+1 camera) | Unlimited | Unlimited |
+| ICLR 2027 | 9 pages (+1 camera) | Unlimited | Unlimited |
 | ACL 2025 | 8 pages (long) | Unlimited | Unlimited |
-| AAAI 2026 | 7 pages (+1 camera) | Unlimited | Unlimited |
-| COLM 2025 | 9 pages (+1 camera) | Unlimited | Unlimited |
+| AAAI-27 | 7 pages | Pages 8-9 only (9 pages total) | Separate supplementary file |
+| COLM 2026 | 9 pages | Unlimited | Unlimited |
 
 ---
 
@@ -353,9 +353,9 @@ All conference templates are in the `templates/` directory:
 ```
 templates/
 ├── icml2026/       # ICML 2026 official
-├── iclr2026/       # ICLR 2026 official
-├── neurips2025/    # NeurIPS 2025
+├── iclr2027/       # ICLR 2027 official
+├── neurips2026/    # NeurIPS 2026 official
 ├── acl/            # ACL style files
-├── aaai2026/       # AAAI 2026
-└── colm2025/       # COLM 2025
+├── aaai2027/       # AAAI-27 official
+└── colm2026/       # COLM 2026 official
 ```

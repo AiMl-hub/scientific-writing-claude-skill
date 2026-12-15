@@ -13,7 +13,7 @@ It merges two skills into one consistent set of rules:
 - **Assertive prose.** Hedges (may, could, suggest…) appear only in the Limitations section. Claims elsewhere are narrowed until they are true as stated.
 - **No invented citations.** Every reference is verified in two sources and fetched by DOI or arXiv ID; anything unverifiable becomes a visible placeholder.
 - **Revision workflow.** Light, standard and deep edits; reverse outlines; author queries (`[AQ: …]`) instead of invented content; tracked changes for .docx.
-- **LaTeX templates** for NeurIPS 2025, ICML 2026, ICLR 2026, ACL, AAAI 2026 and COLM 2025, plus a venue-conversion workflow.
+- **LaTeX templates** for NeurIPS 2026, ICML 2026, ICLR 2027, ACL, AAAI-27 and COLM 2026, plus a venue-conversion workflow.
 - **Humanizer pass.** Removes AI-writing tells while keeping field conventions. Uses a humanizer skill if one is installed, with a built-in fallback.
 
 American spelling is the default; British spelling is kept when the author or venue uses it.

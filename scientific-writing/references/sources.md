@@ -57,7 +57,7 @@ This document lists all authoritative sources used to build this skill, organize
 
 | Document | URL | Purpose |
 |----------|-----|---------|
-| Author Guide 2026 | [ICLR](https://iclr.cc/Conferences/2026/AuthorGuide) | Submission requirements, LLM disclosure |
+| Author Guidelines 2027 | [ICLR](https://iclr.cc/Conferences/2027/AuthorGuidelines) | Submission requirements, AI use statement |
 | Reviewer Guide 2025 | [ICLR](https://iclr.cc/Conferences/2025/ReviewerGuide) | Review process, evaluation |
 
 ### ACL/EMNLP

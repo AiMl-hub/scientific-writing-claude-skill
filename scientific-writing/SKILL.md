@@ -300,24 +300,24 @@ API code and BibTeX management: references/citation-workflow.md.
 
 ### Venue requirements
 
-Snapshot from the source skill. **Verify page limits and required sections on the venue's current call for papers before relying on them**; they change every year.
+Snapshot from December 2026; the ICML and ACL rows come from the source skill. **Verify page limits and required sections on the venue's current call for papers before relying on them**; they change every year.
 
 | Venue | Pages | Camera-ready extra | Key requirement |
 |---|---|---|---|
-| NeurIPS 2025 | 9 | +0 | Mandatory checklist; lay summary if accepted |
+| NeurIPS 2026 | 9 | +1 | Mandatory checklist; lay summary if accepted |
 | ICML 2026 | 8 | +1 | Broader Impact Statement |
-| ICLR 2026 | 9 | +1 | LLM-use disclosure; reciprocal reviewing |
+| ICLR 2027 | 9 | +1 | Mandatory AI use statement; reciprocal reviewing |
 | ACL 2025 | 8 (long) | varies | Limitations section mandatory |
-| AAAI 2026 | 7 | +1 | Strict style-file adherence |
-| COLM 2025 | 9 | +1 | Language-model focus |
+| AAAI-27 | 7 (9 with references) | check | Reproducibility checklist; strict style-file adherence |
+| COLM 2026 | 9 | check | Language-model focus |
 
-Common to all: double-blind (anonymize), references do not count toward the limit, appendices unlimited but reviewers need not read them, LaTeX required. Checklists: references/checklists.md.
+Common to all: double-blind (anonymize), references do not count toward the limit (AAAI caps the total at 9 pages), appendices unlimited but reviewers need not read them (AAAI takes them as separate supplementary files), LaTeX required. Checklists: references/checklists.md.
 
 ### Starting from a template
 
-Templates are in templates/ (NeurIPS 2025, ICML 2026, ICLR 2026, ACL, AAAI 2026, COLM 2025; see templates/README.md).
-1. Copy the entire template directory, not just the main .tex (style, .bst and Makefile are needed).
-2. Compile it unchanged first (`latexmk -pdf main.tex`); fix the toolchain before writing.
+Templates are in templates/ (NeurIPS 2026, ICML 2026, ICLR 2027, ACL, AAAI-27, COLM 2026; see templates/README.md).
+1. Copy the entire template directory, not just the main .tex (style, .bst and checklist files are needed).
+2. Compile it unchanged first (`latexmk -pdf <example>.tex`; file names are in templates/README.md); fix the toolchain before writing.
 3. Replace content section by section, compiling after each. Keep template examples commented out until the end.
 4. Use the template's macros; define `\method{}` for consistent naming.
 5. Never edit .sty files or add packages without need. Clean up template artifacts only at the end.
@@ -327,7 +327,7 @@ Templates are in templates/ (NeurIPS 2025, ICML 2026, ICLR 2026, ACL, AAAI 2026,
 1. Start from a fresh copy of the target template. Never copy preambles or `\usepackage` lines across.
 2. Move content only: section text, figures, tables, .bib entries.
 3. Adjust to the page limit (cut: proofs to appendix, merge experiments, condense Related Work; expand: ablations, baselines, qualitative examples, fuller limitations).
-4. Add the target venue's required sections (Broader Impact for ICML, LLM disclosure for ICLR, Limitations and Ethics for ACL, checklist for NeurIPS).
+4. Add the target venue's required sections (Broader Impact for ICML, AI use statement for ICLR, Limitations and Ethics for ACL, checklists for NeurIPS and AAAI).
 5. Update references: remove identifying self-citations, replace "under review" with published versions, add new relevant work (verified).
 6. Address previous reviews in the content, but do not mention the previous submission or its reviews.
 

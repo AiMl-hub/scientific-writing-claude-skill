@@ -108,11 +108,11 @@ tlmgr install <package-name>
 | Conference | Directory | Year | Source |
 |------------|-----------|------|--------|
 | ICML | `icml2026/` | 2026 | [Official ICML](https://icml.cc/Conferences/2026/AuthorInstructions) |
-| ICLR | `iclr2026/` | 2026 | [Official GitHub](https://github.com/ICLR/Master-Template) |
-| NeurIPS | `neurips2025/` | 2025 | Community template |
-| ACL | `acl/` | 2025+ | [Official ACL](https://github.com/acl-org/acl-style-files) |
-| AAAI | `aaai2026/` | 2026 | [AAAI Author Kit](https://aaai.org/authorkit26/) |
-| COLM | `colm2025/` | 2025 | [Official COLM](https://github.com/COLM-org/Template) |
+| ICLR | `iclr2027/` | 2027 | [Official GitHub](https://github.com/ICLR/Master-Template) |
+| NeurIPS | `neurips2026/` | 2026 | [Official NeurIPS](https://media.neurips.cc/Conferences/NeurIPS2026/Formatting_Instructions_For_NeurIPS_2026.zip) |
+| ACL | `acl/` | Not year-specific | [Official ACL](https://github.com/acl-org/acl-style-files) |
+| AAAI | `aaai2027/` | 2027 | [AAAI Author Kit](https://aaai.org/authorkit27/) |
+| COLM | `colm2026/` | 2026 | [Official COLM](https://github.com/COLM-org/Template) |
 
 ## Usage
 
@@ -133,12 +133,12 @@ Key files:
 - `icml2026.bst` - Bibliography style
 - `example_paper.tex` - Example document
 
-### ICLR 2026
+### ICLR 2027
 
 ```latex
 \documentclass{article}
-\usepackage[submission]{iclr2026_conference}  % For submission
-% \usepackage[final]{iclr2026_conference}  % For camera-ready
+\usepackage{iclr2027_conference,times}  % Anonymized by default
+% \iclrfinalcopy  % Uncomment for camera-ready only
 
 \begin{document}
 % Your paper content
@@ -146,9 +146,32 @@ Key files:
 ```
 
 Key files:
-- `iclr2026_conference.sty` - Style file
-- `iclr2026_conference.bst` - Bibliography style
-- `iclr2026_conference.tex` - Example document
+- `iclr2027_conference.sty` - Style file
+- `iclr2027_conference.bst` - Bibliography style
+- `iclr2027_conference.tex` - Example document
+
+The AI use statement is required. It is at most 1 page and does not count toward the page limit; the example document includes boilerplate.
+
+### NeurIPS 2026
+
+```latex
+\documentclass{article}
+\usepackage{neurips_2026}  % For submission (anonymized, with line numbers)
+% \usepackage[main, final]{neurips_2026}  % For camera-ready
+% \usepackage[preprint]{neurips_2026}  % For arXiv
+
+\begin{document}
+% Your paper content
+\input{checklist.tex}
+\end{document}
+```
+
+Key files:
+- `neurips_2026.sty` - Style file (loads `natbib`; pass `nonatbib` to load it yourself)
+- `neurips_2026.tex` - Example document, with the options for the other tracks
+- `checklist.tex` - Mandatory paper checklist; papers without it are desk rejected
+
+No `.bst` file is included. Use a standard style such as `plainnat`.
 
 ### ACL Venues (ACL, EMNLP, NAACL)
 
@@ -167,12 +190,12 @@ Key files:
 - `acl_natbib.bst` - Bibliography style
 - `acl_latex.tex` - Example document
 
-### AAAI 2026
+### AAAI-27
 
 ```latex
 \documentclass[letterpaper]{article}
-\usepackage[submission]{aaai2026}  % For submission
-% \usepackage{aaai2026}  % For camera-ready
+\usepackage[submission]{aaai2027}  % For submission
+% \usepackage{aaai2027}  % For camera-ready
 
 \begin{document}
 % Your paper content
@@ -180,15 +203,21 @@ Key files:
 ```
 
 Key files:
-- `aaai2026.sty` - Style file
-- `aaai2026.bst` - Bibliography style
+- `aaai2027.sty` - Style file (pdfLaTeX only)
+- `aaai2027.bst` - Bibliography style (set by the style file; do not add `\bibliographystyle`)
+- `AnonymousSubmission2027.tex` - Example submission
+- `CameraReady2027.tex` - Example camera-ready paper
+- `ReproducibilityChecklist.tex` - Required; upload it separately from the paper
 
-### COLM 2025
+The Word templates and sample PDFs from the official kit are not included here.
+
+### COLM 2026
 
 ```latex
 \documentclass{article}
-\usepackage[submission]{colm2025_conference}  % For submission
-% \usepackage[final]{colm2025_conference}  % For camera-ready
+\usepackage[submission]{colm2026_conference}  % For submission
+% \usepackage[final]{colm2026_conference}  % For camera-ready
+% \usepackage[preprint]{colm2026_conference}  % For arXiv
 
 \begin{document}
 % Your paper content
@@ -196,19 +225,20 @@ Key files:
 ```
 
 Key files:
-- `colm2025_conference.sty` - Style file
-- `colm2025_conference.bst` - Bibliography style
+- `colm2026_conference.sty` - Style file
+- `colm2026_conference.bst` - Bibliography style
+- `colm2026_conference.tex` - Example document
 
 ## Page Limits Summary
 
 | Conference | Submission | Camera-Ready | Notes |
 |------------|-----------|--------------|-------|
 | ICML 2026 | 8 pages | 9 pages | +unlimited refs/appendix |
-| ICLR 2026 | 9 pages | 10 pages | +unlimited refs/appendix |
-| NeurIPS 2025 | 9 pages | 9 pages | +checklist outside limit |
+| ICLR 2027 | 9 pages | 10 pages | +unlimited refs/appendix |
+| NeurIPS 2026 | 9 pages | 10 pages | +unlimited refs/appendix, checklist outside limit |
 | ACL 2025 | 8 pages (long) | varies | +unlimited refs/appendix |
-| AAAI 2026 | 7 pages | 8 pages | +unlimited refs/appendix |
-| COLM 2025 | 9 pages | 10 pages | +unlimited refs/appendix |
+| AAAI-27 | 7 pages | check venue | 9 pages total; pages 8-9 for references only |
+| COLM 2026 | 9 pages | check venue | +unlimited refs |
 
 ## Common Issues
 
