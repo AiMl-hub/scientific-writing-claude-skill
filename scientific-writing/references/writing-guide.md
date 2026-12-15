@@ -68,40 +68,49 @@ Studies of reviewer behavior show:
 
 ## Abstract Writing Formula
 
-### Sebastian Farquhar's 5-Sentence Formula
+### Problem-to-Evidence Abstract
 
-1. **What you achieved**: "We introduce...", "We prove...", "We demonstrate..."
-2. **Why this is hard and important**
-3. **How you do it** (with specialist keywords for discoverability)
-4. **What evidence you have**
-5. **Your most remarkable number/result**
-
-### Example (Good Abstract)
+One paragraph, usually 8 to 11 sentences, in this order. SKILL.md section 4 explains each move.
 
 ```
-We prove that gradient descent on overparameterized neural networks
-converges to global minima at a linear rate. [What]
-This resolves a fundamental question about why deep learning works
-despite non-convex optimization landscapes. [Why hard/important]
-Our proof relies on showing that the Neural Tangent Kernel remains
-approximately constant during training, reducing the problem to
-kernel regression. [How with keywords]
-We validate our theory on CIFAR-10 and ImageNet, showing that
-predicted convergence rates match experiments within 5%. [Evidence]
-This is the first polynomial-time convergence guarantee for
-networks with practical depth and width. [Remarkable result]
+[Context] X is widely used for [task].
+[Problem] However, it frequently fails to [specific failure].
+[Consequence] Consequently, users [specific behavior or cost].
+[Gap] Existing [datasets/methods] rely mainly on [assumption] and do not
+capture [what is missing].
+[What we did] In this paper, we conduct [study] that collects [data] from
+[n = ?] participants.
+[What we introduce] We then introduce [NAME], a [type of method] that
+[what it does].
+[How it works] Training combines [A] and [B] with [key design choice].
+[Main result] On [held-out setting], [method] increases [metric] by
+[VALUE?]% relative to [baseline].
+[Further result] Additionally, [component] reduces [metric] by [VALUE?]%
+compared with [second baseline].
+[Implication] These results suggest that [claim within the evidence].
+[Release] Code and data will be released.
 ```
+
+The labels and line breaks are for planning only. The finished abstract is continuous prose.
+
+### What to Check
+
+- The order holds, and each sentence has one job.
+- Every number has a metric, an evaluation setting and a baseline.
+- There are no colons, bullets or citations.
+- "Suggest" appears at most once, in the implication sentence.
+- The release sentence is there only if the author confirmed it.
 
 ### What to Avoid
 
 From Zachary Lipton: "If the first sentence can be pre-pended to any ML paper, delete it."
 
+The context sentence must name the setting of this problem and lead directly to the failure in the next sentence.
+
 **Delete these openings**:
 - "Large language models have achieved remarkable success..."
 - "Deep learning has revolutionized..."
 - "In recent years, neural networks have..."
-
-**Start with your specific contribution instead.**
 
 ---
 

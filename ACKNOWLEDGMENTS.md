@@ -13,13 +13,13 @@ Much of this skill's ML-conference track comes from the **ml-paper-writing** ski
 Reused or adapted from it:
 
 - the narrative principle (What / Why / So What) and the one-sentence contribution;
-- Farquhar's 5-sentence abstract, the introduction, methods, experiments, related work and limitations guidance;
+- the introduction, methods, experiments, related work and limitations guidance;
 - the citation verification workflow and `references/citation-workflow.md`;
 - the venue requirements table, conversion workflow and template workflow;
 - `references/writing-guide.md`, `references/checklists.md`, `references/reviewer-guidelines.md`, `references/sources.md`;
 - the selection of LaTeX templates in `templates/` (the files now come from the official conference sources listed in `scientific-writing/templates/README.md`).
 
-Changes made in this merge: hedging restricted to the Limitations section; "use the accurate verb" in place of the original "never say combine/modify/extend" advice; signposting allowed only when it states a claim; venue-dependent abstract and section structure; a "draft first, flag with the draft" autonomy rule; and literature handling that differs between drafting and revision.
+Changes made in this merge: hedging restricted to the Limitations section; "use the accurate verb" in place of the original "never say combine/modify/extend" advice; signposting allowed only when it states a claim; a problem-to-evidence abstract in place of Farquhar's 5-sentence formula; colons used only to introduce lists; venue-dependent section structure; a "draft first, flag with the draft" autonomy rule; and literature handling that differs between drafting and revision.
 
 ## Writing advice behind the skill
 

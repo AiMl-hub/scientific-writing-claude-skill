@@ -9,8 +9,9 @@ It merges two skills into one consistent set of rules:
 
 ## What it does
 
-- **Two venue tracks.** Journals get IMRaD and a context-first abstract. ML conferences get Farquhar's 5-sentence abstract, contribution bullets, standalone Related Work and Limitations, and the venue checklist.
-- **Assertive prose.** Hedges (may, could, suggest…) appear only in the Limitations section. Claims elsewhere are narrowed until they are true as stated.
+- **Two venue tracks.** Journals get IMRaD. ML conferences get contribution bullets, standalone Related Work and Limitations, and the venue checklist.
+- **Problem-to-evidence abstracts.** Context, problem, gap, what was done, results with baselines, implication.
+- **Assertive prose.** Hedges (may, could, suggest…) appear only in the Limitations section, apart from one "suggest" in the abstract's closing implication. Colons only introduce lists. Claims elsewhere are narrowed until they are true as stated.
 - **No invented citations.** Every reference is verified in two sources and fetched by DOI or arXiv ID; anything unverifiable becomes a visible placeholder.
 - **Revision workflow.** Light, standard and deep edits; reverse outlines; author queries (`[AQ: …]`) instead of invented content; tracked changes for .docx.
 - **LaTeX templates** for NeurIPS 2026, ICML 2026, ICLR 2027, ACL, AAAI-27 and COLM 2026, plus a venue-conversion workflow.

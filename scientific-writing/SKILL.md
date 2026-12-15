@@ -8,10 +8,10 @@ license: MIT (see LICENSE and ACKNOWLEDGMENTS.md in the repository root)
 
 Write and revise scientific text that is clear, specific, evidence-led and does not read as AI-generated. One core discipline (sections 1 to 8) applies to every paper. Where journals and ML conferences differ, the rule is split by **venue track**:
 
-- **Journal track** (default): journals and other fields. IMRaD, prose funnel, context-first abstract.
-- **ML track**: NeurIPS, ICML, ICLR, ACL/EMNLP, AAAI, COLM, or any paper the user says targets an ML conference. Story-first abstract, contribution bullets, Related Work and Limitations sections, LaTeX templates, checklists.
+- **Journal track** (default): journals and other fields. IMRaD, prose funnel.
+- **ML track**: NeurIPS, ICML, ICLR, ACL/EMNLP, AAAI, COLM, or any paper the user says targets an ML conference. Contribution bullets, Related Work and Limitations sections, LaTeX templates, checklists.
 
-If the venue is unknown and it changes the structure (page limit, skeleton, abstract formula), ask once. If the user is not there, infer from the field (ML topic plus conference vocabulary means ML track) and say which track you took.
+If the venue is unknown and it changes the structure (page limit, skeleton), ask once. If the user is not there, infer from the field (ML topic plus conference vocabulary means ML track) and say which track you took.
 
 ## Modes
 
@@ -89,8 +89,20 @@ Readers meet a paper as title → abstract → introduction → figures → mayb
 ## 4. What each section does
 
 **Abstract** (write last; must match the paper exactly, numbers included; no citations, no undefined abbreviations, no claims absent from the body).
-- *Journal track*: context in one sentence → gap → aim → method → main results with numbers → implication.
-- *ML track* (Farquhar's five sentences): (1) what you achieved ("We introduce/prove/show…"); (2) why it is hard and important; (3) how you do it, with the specialist keywords people search for; (4) what evidence you have; (5) your most remarkable number. Delete any opener that could be pasted onto any ML paper ("Large language models have achieved remarkable success…"). No hedges in the abstract.
+Write one paragraph that moves from problem to evidence, on both tracks, in this order:
+1. **Context**: one sentence on the setting, specific to this problem.
+2. **Problem**: what fails ("However, …").
+3. **Consequence**: what people do or suffer because of it ("Consequently, …").
+4. **Gap**: what existing data, methods or studies miss.
+5. **What we did**: the study or first contribution ("In this paper, we …"), with its scale (participants, samples, datasets).
+6. **What we introduce**: the named method and what it does ("We then introduce X, a Y that …").
+7. **How it works**: the one or two design choices that matter, with the specialist keywords people search for.
+8. **Main result**: the number, the evaluation setting and the comparison ("On held-out X, A increases B by N% relative to C").
+9. **Further result**: a second number with its own baseline, if there is one.
+10. **Implication**: one sentence that stays within the evidence ("These results suggest that …").
+11. **Release**: code and data availability, only if the author confirms it.
+
+Merge or drop moves that do not apply (a theory paper has no participants), but keep the order. Give each sentence one job. Every number names its baseline. Define abbreviations at first use. Use connectors (However, Consequently, Then, Additionally) only where the relation holds. Use no colons and no bullets. On the journal track, state the aim in move 5 and follow any structured-abstract headings the journal requires. The context sentence must lead directly to the problem; delete it if it could open any paper in the field ("Large language models have achieved remarkable success…"). Skeleton: references/writing-guide.md.
 
 **Introduction.** A funnel on both tracks:
 1. Importance, with a specific fact ("X causes N% of Y", not "X has received considerable attention").
@@ -135,6 +147,7 @@ Readers meet a paper as title → abstract → introduction → figures → mayb
 - Use the verb that accurately describes the contribution. If you combined two methods, say "combine" and state what the combination achieves; do not inflate to "develop" or "introduce."
 - Pick the precise verb, not the grander one: "use" is often right, and "employ"/"utilize" are not default substitutes for it.
 - Define each abbreviation once at first use. One term for one thing; never vary terms for style. State assumptions formally before theorems and give intuition alongside proofs.
+- Colons only introduce a list ("We test three models: A, B and C"). Never use one to join clauses or to set up an explanation, result or punchline; use a period, "because", "that is" or a new sentence. This covers titles, headings, captions and abstracts too. Leave colons in ratios, times, code, equations, quotations and the titles of cited works.
 - Comma after introductory words, phrases and clauses. Check subject–verb agreement and dangling modifiers.
 - Transitions only where the logical relation exists (sequence, contrast, cause, example). Avoid emphasis connectors (indeed, certainly, moreover) and stacked connectors.
 - Signposting: allowed when it states a claim ("Section 4 shows that X holds under distribution shift"). Cut empty self-description ("In this section, we will explore…").
@@ -142,7 +155,7 @@ Readers meet a paper as title → abstract → introduction → figures → mayb
 
 ## 6. Hedging: only in the Limitations section
 
-Hedges belong in the Limitations section and nowhere else. On the journal track, that is the limitations paragraph(s) of the Discussion. Everywhere else (title, abstract, introduction, methods, results, discussion, conclusion, cover letter) state claims as findings.
+Hedges belong in the Limitations section and nowhere else. On the journal track, that is the limitations paragraph(s) of the Discussion. The only exception is the implication sentence of the abstract, which may use "These results suggest that …" once. Everywhere else (title, abstract, introduction, methods, results, discussion, conclusion, cover letter) state claims as findings.
 
 - Hedging words: may, might, could, can (in the sense of possibility), possibly, potentially, perhaps, likely, appear to, seem to, suggest, tend to, it is possible that.
 - If a claim outside Limitations cannot be stated truthfully without a hedge, do not hedge it. Either narrow the claim until it is true as stated ("X improved accuracy on the three benchmarks tested", not "X may improve accuracy in general"), or move the uncertainty into the Limitations section.
@@ -157,7 +170,7 @@ Skeletons, not text to paste. Fill every slot with a specific fact; if a skeleto
 - Importance: "X is the leading cause of Y in Z."
 - Literature: "Previous studies of X reported Y (refs)." / "Author (year) showed that X."
 - Gap: "However, X has not been measured in Y." / "Studies to date have focused on X; Y has not been examined."
-- Controversy: "There is no consensus on X: A reported Y, whereas B reported Z."
+- Controversy: "There is no consensus on X. A reported Y, whereas B reported Z."
 - Aim: "Here we test whether X." / "This study addresses two questions: (1) … (2) …"
 - Contribution (ML): "We introduce X, a Y that reduces Z by N% on W."
 - Method rationale: "We used a longitudinal design to capture X."
@@ -174,7 +187,7 @@ Run the humanizer skill if installed (embedded mode: return only the final text)
 
 **Keep:**
 - Passive voice in Methods when the actor is obvious.
-- Hedges inside the Limitations section (section 6); remove them everywhere else.
+- Hedges inside the Limitations section, and the abstract's implication sentence with its one "suggest" (section 6); remove hedges everywhere else.
 - "Novel" and "new" to describe a contribution, and "highlight" as a verb at most once per paper (never as a paragraph opener).
 - Technical senses of flagged words: "robust" (robust statistics), "key" (cryptographic key, key residue), "significant" (statistical only).
 - Field-standard headings and the venue's heading case.
@@ -189,6 +202,7 @@ Run the humanizer skill if installed (embedded mode: return only the final text)
 - Forced triads, especially in abstracts and introductions.
 - One-line significance closers.
 - Unnamed authority ("studies have shown") → add the citation or `[CITATION NEEDED]`.
+- Colons that do not introduce a list (section 5).
 - Em and en dashes used as connectors (keep en dashes in numeric ranges if the style requires them).
 - Empty self-description and chat residue.
 
@@ -361,7 +375,9 @@ No flattery, no inflated claims. Say which readers and why.
 - Every figure caption stands alone; figures colorblind-safe and legible at print size.
 - ML track: within the page limit, required sections and checklist done, anonymized, error bars and compute reported.
 - No invented data or references; all placeholders listed.
-- No hedging words outside the Limitations section.
+- No hedging words outside the Limitations section, except one "suggest" in the abstract's implication sentence.
+- Every colon introduces a list.
+- The abstract follows the order in section 4, and each number names its baseline.
 - Humanizer pass done; one more search for dashes, "not just", one-line closers, triads, hype words and stacked hedges.
 
 ## What to return
