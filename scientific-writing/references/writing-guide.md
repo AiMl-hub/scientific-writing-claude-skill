@@ -173,9 +173,9 @@ One paragraph per table or figure, in this order. SKILL.md section 4 explains ea
 [Pointer] Table~\ref{tab:x} breaks down the [evaluation set] results by [factor].
 [Trend] Every [group of systems] [finding] on [condition], the [what sets this
 condition apart].
-[Example] For example, with [model], [method] reached [metric] of
+[Example] For example, [method] reached [metric] of
 $[VALUE?] \pm [SD?]$\% on [condition A], compared with
-$[VALUE?] \pm [SD?]$\% on [condition B].
+$[VALUE?] \pm [SD?]$\% on [condition B] with [model].
 [Takeaway] Thus, [items with more of the factor] did not have [lower/higher]
 [metric].
 [Exceptions] [Condition B] had the lowest [metric] for [systems], whereas with

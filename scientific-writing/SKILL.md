@@ -116,8 +116,8 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 - *ML track additions*: conceptual outline or pseudocode, architecture details, all hyperparameters. Present the final design; ablations belong in Experiments.
 
 **Results / Experiments.** Report what was found, in a logical order, without interpretation. Give statistics in full (test, statistic, df, p, effect size, CI). Point to figures by what they show ("Signal decayed within 2 ns (Fig. 3a)"), not "Figure 3 shows the results." A paragraph about a table may open by naming the breakdown ("Table 2 breaks down the results by X") if the next sentence states the main finding. State negative and null results plainly; non-significant is not "no effect."
-- *Results paragraph*, in this order: (1) the table or figure and what it breaks down; (2) the trend that holds across all systems; (3) one example with numbers ("For example, with [model], …"); (4) one measured takeaway ("Thus, …"); (5) the exceptions, with the systems named ("whereas with [model], …"); (6) the size of the effect across conditions, as a range; (7) the limit on the comparison, stated as a fact ("Each level covers only N items, so a single unusually hard item can shift its score"). Drop moves that do not apply. Skeleton: references/writing-guide.md.
-- Put the condition before the claim ("with [model], [method] reached …"), so it covers every number in the sentence. Say exactly which systems a claim covers ("every fine-tuned system", not "every system").
+- *Results paragraph*, in this order: (1) the table or figure and what it breaks down; (2) the trend that holds across all systems; (3) one example with numbers ("For example, [method] reached … with [model]"); (4) one measured takeaway ("Thus, …"); (5) the exceptions, with the systems named ("whereas with [model], …"); (6) the size of the effect across conditions, as a range; (7) the limit on the comparison, stated as a fact ("Each level covers only N items, so a single unusually hard item can shift its score"). Drop moves that do not apply. Skeleton: references/writing-guide.md.
+- In the example sentence, name the model once, at the end ("For example, [method] reached A on X, compared with B on Y with [model]"), not after "For example,". A contrast keeps the model first ("whereas with [model], …"). Say exactly which systems a claim covers ("every fine-tuned system", not "every system").
 - Word takeaways as what was observed ("longer inputs did not have lower accuracy"), not as a cause the design cannot show ("length did not make inputs harder").
 - *ML track additions*: before each experiment, say which claim it tests ("This experiment tests whether…"). Report error bars and say what they are (SD or SE), the number of runs and seeds, hyperparameter search ranges, and compute (hardware, total hours). Settings in detail go to the appendix.
 
@@ -409,7 +409,7 @@ No flattery, no inflated claims. Say which readers and why.
 - Every colon introduces a list, and no list in the body is set as bullets except the contributions.
 - Every entity is introduced before it is referred to; sample sizes are stated; nothing is said in two sections.
 - LaTeX output follows the conventions in section 5 and is in a code block.
-- Results paragraphs go from trend to example, takeaway, exceptions, range and limit; conditions come before claims.
+- Results paragraphs go from trend to example, takeaway, exceptions, range and limit; the example sentence names its model at the end.
 - "For example", "Thus" and "However" open their sentence; no sentence starts with "Of".
 - The abstract follows the order in section 4, and each number names its baseline.
 - Humanizer pass done; one more search for dashes, "not just", one-line closers, triads, hype words and stacked hedges.
