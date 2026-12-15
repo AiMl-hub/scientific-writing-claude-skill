@@ -78,14 +78,14 @@ One paragraph, usually 8 to 11 sentences, in this order. SKILL.md section 4 expl
 [Consequence] Consequently, users [specific behavior or cost].
 [Gap] Existing [datasets/methods] rely mainly on [assumption] and do not
 capture [what is missing].
-[What we did] In this paper, we conduct [study] that collects [data] from
+[What was done] This paper presents [study] that collects [data] from
 [n = ?] participants.
-[What we introduce] We then introduce [NAME], a [type of method] that
-[what it does].
+[What is introduced] The paper also introduces [NAME], a [type of method]
+that [what it does].
 [How it works] Training combines [A] and [B] with [key design choice].
-[Main result] On [held-out setting], [method] increases [metric] by
+[Main result] On [held-out setting], [method] increased [metric] by
 [VALUE?]% relative to [baseline].
-[Further result] Additionally, [component] reduces [metric] by [VALUE?]%
+[Further result] Additionally, [component] reduced [metric] by [VALUE?]%
 compared with [second baseline].
 [Implication] These results suggest that [claim within the evidence].
 [Release] Code and data will be released.
@@ -97,7 +97,8 @@ The labels and line breaks are for planning only. The finished abstract is conti
 
 - The order holds, and each sentence has one job.
 - Every number has a metric, an evaluation setting and a baseline.
-- There are no colons, bullets or citations.
+- There are no colons, bullets or citations, and no "we" or "our".
+- Results are in the past tense.
 - "Suggest" appears at most once, in the implication sentence.
 - The release sentence is there only if the author confirmed it.
 
@@ -152,14 +153,14 @@ The context sentence must name the setting of this problem and lead directly to 
 ### Contribution Bullets: Good vs Bad
 
 **Good:**
-- We prove that X converges in O(n log n) time under assumption Y
-- We introduce Z, a 3-layer architecture that reduces memory by 40%
-- We demonstrate that A outperforms B by 15% on benchmark C
+- Proving that X converges in O(n log n) time under assumption Y
+- Introducing Z, a 3-layer architecture that reduces memory by 40%
+- Systematically evaluating A against B on benchmark C, where A improved accuracy by 15%
 
 **Bad:**
-- We study the problem of X (not a contribution)
-- We provide extensive experiments (too vague)
-- We make several contributions to the field (says nothing)
+- Studying the problem of X (not a contribution)
+- Providing extensive experiments (too vague)
+- Making several contributions to the field (says nothing)
 
 ---
 
@@ -193,7 +194,7 @@ Readers naturally emphasize the **last words of a sentence**. Place your most im
 The beginning of a sentence establishes perspective. Put the "whose story" element first—readers expect the sentence to be about whoever shows up first.
 
 **Weak**: "A novel attention mechanism that computes alignment scores is introduced"
-**Strong**: "To address the alignment problem, we introduce a novel attention mechanism"
+**Strong**: "To address the alignment problem, this paper introduces a novel attention mechanism"
 
 **Principle 4: Old Information Before New**
 
@@ -210,8 +211,8 @@ Each unit of discourse (sentence, paragraph, section) should serve a single func
 
 Express the action of each sentence in its verb, not in nominalized nouns.
 
-**Weak**: "We performed an analysis of the results" (nominalization)
-**Strong**: "We analyzed the results" (action in verb)
+**Weak**: "The study performed an analysis of the results" (nominalization)
+**Strong**: "The study analyzed the results" (action in verb)
 
 **Principle 7: Context Before New Information**
 
@@ -287,7 +288,7 @@ Delete these filler words in almost all cases:
 1. **One idea per sentence** - If struggling to express an idea in one sentence, it needs two
 2. **No repeated sounds** - Avoid similar-sounding words in the same sentence
 3. **Every sentence adds information** - Delete sentences that merely restate
-4. **Active voice always** - Specify the actor ("We find..." not "It is found...")
+4. **Active voice** - Name the actor without "we" ("The ablation shows..." not "It is found..."; merged-skill rule, see SKILL.md section 5)
 5. **Expand contractions** - "don't" → "do not" for formality
 
 #### Paragraph Architecture
@@ -336,7 +337,7 @@ Don't bury key information in the middle of paragraphs.
 
 **Use the verb that accurately describes the work** (merged-skill rule; overrides Lipton's original advice here):
 - If the method combines X and Y, say "combine"; inflating it to "develop" or "introduce" is an overclaim reviewers notice.
-- State what is new about the combination instead: "We combine X and Y; unlike prior combinations, ours does Z, which reduces memory by 40%."
+- State what is new about the combination instead: "The method combines X and Y. Unlike prior combinations, it does Z, which reduces memory by 40%."
 - Do not use "leverage" or other hype words to make a contribution sound larger.
 
 ---
@@ -432,7 +433,7 @@ plt.style.use(['science', 'nature'])
 |---------|----------|
 | Generic abstract opening | Start with your specific contribution |
 | Inconsistent terminology | Choose one term per concept |
-| Passive voice overuse | Use active voice: "We show" not "It is shown" |
+| Passive voice overuse | Use an active subject: "Table 1 shows" not "It is shown" |
 | Hedging everywhere | Assert; keep hedges in the Limitations section only |
 
 ### Figure Mistakes

@@ -19,7 +19,7 @@ Reused or adapted from it:
 - `references/writing-guide.md`, `references/checklists.md`, `references/reviewer-guidelines.md`, `references/sources.md`;
 - the selection of LaTeX templates in `templates/` (the files now come from the official conference sources listed in `scientific-writing/templates/README.md`).
 
-Changes made in this merge: hedging restricted to the Limitations section; "use the accurate verb" in place of the original "never say combine/modify/extend" advice; signposting allowed only when it states a claim; a problem-to-evidence abstract in place of Farquhar's 5-sentence formula; colons used only to introduce lists; venue-dependent section structure; a "draft first, flag with the draft" autonomy rule; and literature handling that differs between drafting and revision.
+Changes made in this merge: hedging restricted to the Limitations section; "use the accurate verb" in place of the original "never say combine/modify/extend" advice; signposting allowed only when it states a claim; a problem-to-evidence abstract in place of Farquhar's 5-sentence formula; colons used only to introduce lists; active voice without "we" or "our"; venue-dependent section structure; a "draft first, flag with the draft" autonomy rule; and literature handling that differs between drafting and revision.
 
 ## Writing advice behind the skill
 

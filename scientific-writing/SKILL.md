@@ -94,15 +94,15 @@ Write one paragraph that moves from problem to evidence, on both tracks, in this
 2. **Problem**: what fails ("However, …").
 3. **Consequence**: what people do or suffer because of it ("Consequently, …").
 4. **Gap**: what existing data, methods or studies miss.
-5. **What we did**: the study or first contribution ("In this paper, we …"), with its scale (participants, samples, datasets).
-6. **What we introduce**: the named method and what it does ("We then introduce X, a Y that …").
+5. **What we did**: the study or first contribution ("This paper presents a user study with N participants that …"), with its scale (participants, samples, datasets).
+6. **What we introduce**: the named method and what it does ("This paper also introduces X, a Y that …").
 7. **How it works**: the one or two design choices that matter, with the specialist keywords people search for.
-8. **Main result**: the number, the evaluation setting and the comparison ("On held-out X, A increases B by N% relative to C").
+8. **Main result**: the number, the evaluation setting and the comparison ("On held-out X, A increased B by N% relative to C").
 9. **Further result**: a second number with its own baseline, if there is one.
 10. **Implication**: one sentence that stays within the evidence ("These results suggest that …").
 11. **Release**: code and data availability, only if the author confirms it.
 
-Merge or drop moves that do not apply (a theory paper has no participants), but keep the order. Give each sentence one job. Every number names its baseline. Define abbreviations at first use. Use connectors (However, Consequently, Then, Additionally) only where the relation holds. Use no colons and no bullets. On the journal track, state the aim in move 5 and follow any structured-abstract headings the journal requires. The context sentence must lead directly to the problem; delete it if it could open any paper in the field ("Large language models have achieved remarkable success…"). Skeleton: references/writing-guide.md.
+Merge or drop moves that do not apply (a theory paper has no participants), but keep the order. Give each sentence one job. Every number names its baseline. Define abbreviations at first use. Use connectors (However, Consequently, Additionally) only where the relation holds. Use no colons and no bullets. On the journal track, state the aim in move 5 and follow any structured-abstract headings the journal requires. The context sentence must lead directly to the problem; delete it if it could open any paper in the field ("Large language models have achieved remarkable success…"). Skeleton: references/writing-guide.md.
 
 **Introduction.** A funnel on both tracks:
 1. Importance, with a specific fact ("X causes N% of Y", not "X has received considerable attention").
@@ -110,9 +110,9 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 3. The gap, problem or controversy.
 4. The question, hypothesis or aims, stated explicitly.
 5. How this work addresses it.
-- *ML track additions*: end with a list of 2 to 4 contributions, each 1 to 2 lines, each a specific claim pointing to the section with the evidence. Keep the introduction to 1 to 1.5 pages; the method should start by page 2 or 3.
+- *ML track additions*: end with a list of 2 to 4 contributions, each 1 to 2 lines, each a specific claim pointing to the section with the evidence. Start each bullet with a strong -ing verb ("Systematically evaluating X on Y", not "Comparing X"). Do not repeat details the introduction has already given. Keep the introduction to 1 to 1.5 pages; the method should start by page 2 or 3.
 
-**Methods / Method.** A skilled reader must be able to reproduce the work from what is written. Give materials and sources, instruments and settings, software with versions, sample sizes and selection, procedure in order, statistical tests and thresholds, and a reason for any non-obvious choice. Passive voice is fine when the actor is obvious.
+**Methods / Method.** A skilled reader must be able to reproduce the work from what is written. Give materials and sources, instruments and settings, software with versions, sample sizes and selection, procedure in order, statistical tests and thresholds, and a reason for any non-obvious choice. Prefer an active subject (the method, the model, the study); use the passive only when none fits and the actor is obvious.
 - *ML track additions*: conceptual outline or pseudocode, architecture details, all hyperparameters. Present the final design; ablations belong in Experiments.
 
 **Results / Experiments.** Report what was found, in a logical order, without interpretation. Give statistics in full (test, statistic, df, p, effect size, CI). Point to figures by what they show ("Signal decayed within 2 ns (Fig. 3a)"), not "Figure 3 shows the results." State negative and null results plainly; non-significant is not "no effect."
@@ -120,7 +120,7 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 
 **Discussion.** Answer the question. For each main finding run the loop: state the finding → what it means → why it matters → how it answers the question. Then compare with published work (agrees, disagrees, extends; cite specifically), offer a model that explains these and published data, weigh alternative explanations, state limitations concretely, and name specific next experiments rather than "further research is needed." On the ML track, much of this sits in Experiments, Related Work and Limitations; keep the same moves.
 
-**Related Work** (ML track). Organize by method or assumption, not paper by paper: "One line of work assumes X [refs]; we assume Y because Z." Cover the work reviewers are likely to know, since they may have written it. Cite only verified papers (section 11).
+**Related Work** (ML track). Organize by method or assumption, not paper by paper: "One line of work assumes X [refs]. This paper assumes Y because Z." Do not restate the introduction. Cover the work reviewers are likely to know, since they may have written it. Cite only verified papers (section 11).
 
 **Limitations** (ML track section; journal track paragraph). Name the weaknesses before reviewers do, concretely, and explain why they do or do not undermine the core claims. Reviewers at major ML venues are told not to penalize honest limitations.
 
@@ -137,21 +137,41 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 - One topic per paragraph, opened by a topic sentence. You should be able to give each paragraph a title.
 - Each sentence makes one clear statement.
 - Reader expectations (Gopen and Swan): keep subject and verb close; put context and familiar information first and the new or important point at the end of the sentence (stress position); set the stage before an equation or result.
-- Put the action in the verb: "We analyzed", not "We performed an analysis"; "We simulated X", not "A simulation of X is done."
-- Prefer active voice; "we" is fine.
+- Put the action in the verb: "The study analyzed X", not "The study performed an analysis of X."
+- No "we" or "our" in the paper. Make the subject "this paper", "the framework", or the method or model itself. "To our knowledge" is the only exception. Cover letters and responses to reviewers may use "we".
+- Prefer active voice. If removing "we" would force a passive verb, find an active subject instead ("GRPO samples …", "the framework applies …").
+- Introduce every entity before referring back to it ("a user study", then "the study"; "N participants, M of whom formed the development set", then "the development set").
+- Add a bridge sentence when the topic shifts, for example from data filtering to rewards.
+- Write complete sentences that make their point explicitly. Do not leave the reader to infer it.
+- Say each thing in one section only. Related Work does not restate the Introduction, and the contributions do not repeat details the reader already has.
 - Replace bare pronouns: "This result shows", not "This shows."
-- Cut filler and intensifiers: very, really, quite, basically, actually, essentially, extremely, highly; "significantly" only in its statistical sense.
+- Cut words that add no meaning: very, really, quite, basically, actually, essentially, extremely, highly, successfully, various, "then" where the order is already clear, and any qualifier already stated once; "significantly" only in its statistical sense.
 - Prefer positive statements: "accessible only in fluorides" over "not accessible apart from fluoride."
 - No opinions ("we believe", "it is clear that", "obviously"). Persuade with evidence.
 - Be precise: "performance" → "accuracy" or "latency"; "high-energy radiation interacts with large molecules" → "860 keV photons ionize 60 MDa proteins."
 - Use the verb that accurately describes the contribution. If you combined two methods, say "combine" and state what the combination achieves; do not inflate to "develop" or "introduce."
+- Keep claims measured. State the sample size ("a user study with N participants") and use verbs the evidence supports ("examines" rather than "measures" when nothing is quantified).
+- Describe the mechanism exactly. Write "rule-based" for code, because "automatic" suggests AI. An algorithm such as GRPO is something a model is trained with, not something that is trained.
+- Make the subject match the examples that follow. If the examples are benchmarks, write "benchmarks", not "systems".
+- Avoid time words that will date, such as "current", "recent" or "to date"; give the year or name the work.
 - Pick the precise verb, not the grander one: "use" is often right, and "employ"/"utilize" are not default substitutes for it.
-- Define each abbreviation once at first use. One term for one thing; never vary terms for style. State assumptions formally before theorems and give intuition alongside proofs.
-- Colons only introduce a list ("We test three models: A, B and C"). Never use one to join clauses or to set up an explanation, result or punchline; use a period, "because", "that is" or a new sentence. This covers titles, headings, captions and abstracts too. Leave colons in ratios, times, code, equations, quotations and the titles of cited works.
+- Define each abbreviation once at first use. One term for one thing; never vary terms for style. For a full paper or a multi-section edit, keep a short list of the chosen terms (method, components, data, participant groups), replace every variant, and reuse the author's list if there is one. State assumptions formally before theorems and give intuition alongside proofs.
+- Avoid colons. The only permitted use is to introduce a list ("The evaluation covers three models: A, B and C"), and a sentence without one is better when it reads as well. Never use one to join clauses or to set up an explanation, result or punchline; use a period, "because", "that is" or a new sentence. This covers titles, headings, captions and abstracts too. Leave colons in ratios, times, code, equations, quotations and the titles of cited works.
+- No numbered or bulleted lists in the body; run items inline as (1) …, (2) …, (3) …. The contribution list is the exception.
+- Do not repeat a connector within a sentence ("that … that … that"). Split or recast it.
+- Hyphenated adjectives such as "zero-shot" go before a noun ("zero-shot models").
+- Spell out a number that starts a sentence, or rephrase.
 - Comma after introductory words, phrases and clauses. Check subject–verb agreement and dangling modifiers.
 - Transitions only where the logical relation exists (sequence, contrast, cause, example). Avoid emphasis connectors (indeed, certainly, moreover) and stacked connectors.
-- Signposting: allowed when it states a claim ("Section 4 shows that X holds under distribution shift"). Cut empty self-description ("In this section, we will explore…").
-- Tense: past for what was done and found; present for established knowledge, what figures show, and the paper's conclusions.
+- Signposting: allowed when it states a claim ("Section 4 shows that X holds under distribution shift"). Cut empty self-description ("This section explores…").
+- Tense: past for what was done and found; present for established knowledge, what a table or figure shows, and the paper's conclusions ("Table 1 shows that X improved accuracy").
+
+### LaTeX conventions
+
+- Quotes as ``` ``quotes'' ```, percent as `\%`, ranges as `--`.
+- A tie `~` before references and numbers: `Stage~1`, `Figure~\ref{fig:x}`, `Smith~\cite{key}`.
+- `\emph{}` rather than `\textit{}`, `vs.\ ` in headings, `$\rightarrow$` for arrows.
+- When returning LaTeX in chat, put it in a code block so the display does not change tildes, quotes or backslashes.
 
 ## 6. Hedging: only in the Limitations section
 
@@ -169,13 +189,13 @@ Skeletons, not text to paste. Fill every slot with a specific fact; if a skeleto
 
 - Importance: "X is the leading cause of Y in Z."
 - Literature: "Previous studies of X reported Y (refs)." / "Author (year) showed that X."
-- Gap: "However, X has not been measured in Y." / "Studies to date have focused on X; Y has not been examined."
+- Gap: "However, X has not been measured in Y." / "Existing studies focus on X and do not examine Y."
 - Controversy: "There is no consensus on X. A reported Y, whereas B reported Z."
-- Aim: "Here we test whether X." / "This study addresses two questions: (1) … (2) …"
-- Contribution (ML): "We introduce X, a Y that reduces Z by N% on W."
-- Method rationale: "We used a longitudinal design to capture X."
+- Aim: "This paper tests whether X." / "This study addresses two questions, (1) … and (2) …"
+- Contribution (ML): "Introducing X, a Y that reduces Z by N% on W." (bullet) / "This paper introduces X, a Y that …" (prose)
+- Method rationale: "A longitudinal design captures X."
 - Results: "X correlated positively with Y (r = , p = )." / "X did not differ between groups (statistics)."
-- Unexpected result: "Contrary to our hypothesis, X." (once, not as a habit)
+- Unexpected result: "Contrary to the hypothesis, X." (once, not as a habit)
 - Comparison: "This agrees with A (year), who found X." / "This differs from B's estimate, likely because Y."
 - Explanation: "One explanation is X; an alternative is Y, which predicts Z."
 - Limitation: "Because X, these results may not apply to Y."
@@ -186,7 +206,7 @@ Skeletons, not text to paste. Fill every slot with a specific fact; if a skeleto
 Run the humanizer skill if installed (embedded mode: return only the final text), with these overrides.
 
 **Keep:**
-- Passive voice in Methods when the actor is obvious.
+- Passive voice in Methods when the actor is obvious and no active subject fits.
 - Hedges inside the Limitations section, and the abstract's implication sentence with its one "suggest" (section 6); remove hedges everywhere else.
 - "Novel" and "new" to describe a contribution, and "highlight" as a verb at most once per paper (never as a paragraph opener).
 - Technical senses of flagged words: "robust" (robust statistics), "key" (cryptographic key, key residue), "significant" (statistical only).
@@ -251,7 +271,7 @@ Structure, then paragraphs, then sentences, then humanizer. Do not polish senten
 ### Rules for editing someone else's draft
 
 - Keep meaning, claims, data, citations and conclusions. Never make a claim stronger than its evidence; flag unsupported claims rather than deleting them silently.
-- Keep the author's voice and field conventions. Leave clear, correct sentences alone.
+- Keep the author's voice and field conventions. Leave clear, correct sentences alone. In standard and deep edits, still remove "we" and "our" (section 5) unless the author or venue wants them.
 - Add no new content to the text: no new results, interpretations, limitations or references. Insert author queries instead: `[AQ: give the sample size]`, `[AQ: citation for this claim]`.
 - Literature in revisions: where a citation is missing, you may search for candidates with the citation workflow and list the verified ones separately under "Suggested references" for the author to accept. Do not insert them into the text.
 - To meet a length limit, cut in this order: repetition across sections, staged openers and self-description, stacked hedges and qualifiers, then lower-priority detail (ask before cutting results or methods). On the ML track, move proofs and secondary experiments to the appendix, merge similar experiments into one table, and condense Related Work (cite surveys).
@@ -371,12 +391,15 @@ No flattery, no inflated claims. Say which readers and why.
 - Every claim traces to a result or a verified citation; no reference written from memory.
 - The abstract matches the body, numbers included.
 - Thesis and body agree (mode 3).
-- Abbreviations defined at first use; terms, units and significant figures consistent.
+- Abbreviations defined at first use; terms, units and significant figures consistent; one name per concept throughout.
 - Every figure caption stands alone; figures colorblind-safe and legible at print size.
 - ML track: within the page limit, required sections and checklist done, anonymized, error bars and compute reported.
 - No invented data or references; all placeholders listed.
 - No hedging words outside the Limitations section, except one "suggest" in the abstract's implication sentence.
-- Every colon introduces a list.
+- No "we" or "our" except "to our knowledge"; no passive verb where an active subject fits.
+- Every colon introduces a list, and no list in the body is set as bullets except the contributions.
+- Every entity is introduced before it is referred to; sample sizes are stated; nothing is said in two sections.
+- LaTeX output follows the conventions in section 5 and is in a code block.
 - The abstract follows the order in section 4, and each number names its baseline.
 - Humanizer pass done; one more search for dashes, "not just", one-line closers, triads, hype words and stacked hedges.
 
