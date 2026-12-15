@@ -81,7 +81,7 @@ One paragraph, usually 8 to 11 sentences, in this order. SKILL.md section 4 expl
 capture [what is missing].
 [What was done] This paper presents [study] that collects [data] from
 [n = ?] participants.
-[What is introduced] The paper also introduces [NAME], a [type of method]
+[What is introduced] This paper also introduces [NAME], a [type of method]
 that [what it does].
 [How it works] Training combines [A] and [B] with [key design choice].
 [Main result] On [held-out setting], [method] increased [metric] by
@@ -98,7 +98,7 @@ The labels and line breaks are for planning only. The finished abstract is conti
 
 - The order holds, and each sentence has one job.
 - Every number has a metric, an evaluation setting and a baseline.
-- There are no colons, bullets or citations, and no "we" or "our".
+- There are no colons, bullets or citations.
 - Results are in the past tense.
 - "Suggest" appears at most once, in the implication sentence.
 - The release sentence is there only if the author confirmed it.
@@ -182,11 +182,9 @@ $[VALUE?] \pm [SD?]$\% on [condition B] with [model].
 [other model], [systems] had their lowest [metric] on [condition C].
 [Range] Adding [component] raised [metric] at every [level] for all [n = ?]
 models, by [VALUE?]\% to [VALUE?]\%.
-[Limit] Each [level] covers only [n = ?] [items], so a single unusual [item] can
-shift the score of its [level].
 ```
 
-The labels and line breaks are for planning only. Check every ranking and range against the table before returning the paragraph.
+The labels and line breaks are for planning only. Put limits on the comparison in Limitations ("Each [level] covers only [n = ?] [items], so the differences between [levels] may not hold for other [items]"). Check every ranking and range against the table before returning the paragraph.
 
 ---
 
@@ -314,7 +312,7 @@ Delete these filler words in almost all cases:
 1. **One idea per sentence** - If struggling to express an idea in one sentence, it needs two
 2. **No repeated sounds** - Avoid similar-sounding words in the same sentence
 3. **Every sentence adds information** - Delete sentences that merely restate
-4. **Active voice** - Name the actor without "we" ("The ablation shows..." not "It is found..."; merged-skill rule, see SKILL.md section 5)
+4. **Active voice** - Name the actor ("The ablation shows..." not "It is found..."; order of subjects in SKILL.md section 5)
 5. **Expand contractions** - "don't" → "do not" for formality
 
 #### Paragraph Architecture
