@@ -97,7 +97,7 @@ Write one paragraph that moves from problem to evidence, on both tracks, in this
 5. **What we did**: the study or first contribution ("This paper presents a user study with N participants that …"), with its scale (participants, samples, datasets).
 6. **What we introduce**: the named method and what it does ("This paper also introduces X, a Y that …").
 7. **How it works**: the one or two design choices that matter, with the specialist keywords people search for.
-8. **Main result**: the number, the evaluation setting and the comparison ("On held-out X, A increased B by N% relative to C").
+8. **Main result**: the number, the evaluation setting and the comparison ("On held-out X, A increased B by N% over C", or "by N% relative to C" for a ratio; section 5).
 9. **Further result**: a second number with its own baseline, if there is one.
 10. **Implication**: one sentence that stays within the evidence ("These results suggest that …").
 11. **Release**: code and data availability, only if the author confirms it.
@@ -115,7 +115,10 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 **Methods / Method.** A skilled reader must be able to reproduce the work from what is written. Give materials and sources, instruments and settings, software with versions, sample sizes and selection, procedure in order, statistical tests and thresholds, and a reason for any non-obvious choice. Prefer an active subject (the method, the model, the study); use the passive only when none fits and the actor is obvious.
 - *ML track additions*: conceptual outline or pseudocode, architecture details, all hyperparameters. Present the final design; ablations belong in Experiments.
 
-**Results / Experiments.** Report what was found, in a logical order, without interpretation. Give statistics in full (test, statistic, df, p, effect size, CI). Point to figures by what they show ("Signal decayed within 2 ns (Fig. 3a)"), not "Figure 3 shows the results." State negative and null results plainly; non-significant is not "no effect."
+**Results / Experiments.** Report what was found, in a logical order, without interpretation. Give statistics in full (test, statistic, df, p, effect size, CI). Point to figures by what they show ("Signal decayed within 2 ns (Fig. 3a)"), not "Figure 3 shows the results." A paragraph about a table may open by naming the breakdown ("Table 2 breaks down the results by X") if the next sentence states the main finding. State negative and null results plainly; non-significant is not "no effect."
+- *Results paragraph*, in this order: (1) the table or figure and what it breaks down; (2) the trend that holds across all systems; (3) one example with numbers ("For example, with [model], …"); (4) one measured takeaway ("Thus, …"); (5) the exceptions, with the systems named ("whereas with [model], …"); (6) the size of the effect across conditions, as a range; (7) the limit on the comparison, stated as a fact ("Each level covers only N items, so a single unusually hard item can shift its score"). Drop moves that do not apply. Skeleton: references/writing-guide.md.
+- Put the condition before the claim ("with [model], [method] reached …"), so it covers every number in the sentence. Say exactly which systems a claim covers ("every fine-tuned system", not "every system").
+- Word takeaways as what was observed ("longer inputs did not have lower accuracy"), not as a cause the design cannot show ("length did not make inputs harder").
 - *ML track additions*: before each experiment, say which claim it tests ("This experiment tests whether…"). Report error bars and say what they are (SD or SE), the number of runs and seeds, hyperparameter search ranges, and compute (hardware, total hours). Settings in detail go to the appendix.
 
 **Discussion.** Answer the question. For each main finding run the loop: state the finding → what it means → why it matters → how it answers the question. Then compare with published work (agrees, disagrees, extends; cite specifically), offer a model that explains these and published data, weigh alternative explanations, state limitations concretely, and name specific next experiments rather than "further research is needed." On the ML track, much of this sits in Experiments, Related Work and Limitations; keep the same moves.
@@ -151,6 +154,7 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 - Be precise: "performance" → "accuracy" or "latency"; "high-energy radiation interacts with large molecules" → "860 keV photons ionize 60 MDa proteins."
 - Use the verb that accurately describes the contribution. If you combined two methods, say "combine" and state what the combination achieves; do not inflate to "develop" or "introduce."
 - Keep claims measured. State the sample size ("a user study with N participants") and use verbs the evidence supports ("examines" rather than "measures" when nothing is quantified).
+- Write differences with "%", not "percentage points". When the metric is itself a percentage, a plain "%" means the absolute difference, and a ratio is always marked "relative". A rise from 50% to 60% is "10%" or "a 20% relative increase". Where a reader could confuse the two, give both values ("from 50% to 60%"). Use "percentage points" only if the author or venue asks for it.
 - Describe the mechanism exactly. Write "rule-based" for code, because "automatic" suggests AI. An algorithm such as GRPO is something a model is trained with, not something that is trained.
 - Make the subject match the examples that follow. If the examples are benchmarks, write "benchmarks", not "systems".
 - Avoid time words that will date, such as "current", "recent" or "to date"; give the year or name the work.
@@ -162,6 +166,7 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 - Hyphenated adjectives such as "zero-shot" go before a noun ("zero-shot models").
 - Spell out a number that starts a sentence, or rephrase.
 - Comma after introductory words, phrases and clauses. Check subject–verb agreement and dangling modifiers.
+- Put connectors at the start of the sentence, followed by a comma ("For example, X …", "Thus, X …", "However, X …"), not in the middle ("X, for example, …", "X thus …"). Connectors that join two clauses, such as "whereas" and "because", stay between them.
 - Transitions only where the logical relation exists (sequence, contrast, cause, example). Avoid emphasis connectors (indeed, certainly, moreover) and stacked connectors.
 - Signposting: allowed when it states a claim ("Section 4 shows that X holds under distribution shift"). Cut empty self-description ("This section explores…").
 - Tense: past for what was done and found; present for established knowledge, what a table or figure shows, and the paper's conclusions ("Table 1 shows that X improved accuracy").
@@ -170,6 +175,7 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 
 - Quotes as ``` ``quotes'' ```, percent as `\%`, ranges as `--`.
 - A tie `~` before references and numbers: `Stage~1`, `Figure~\ref{fig:x}`, `Smith~\cite{key}`.
+- Mean and spread as `$80.0 \pm 1.5$\%`, with one percent sign after the spread; ranges of percentages as `2.0\% to 9.0\%`. Use one format throughout the paper.
 - `\emph{}` rather than `\textit{}`, `vs.\ ` in headings, `$\rightarrow$` for arrows.
 - When returning LaTeX in chat, put it in a code block so the display does not change tildes, quotes or backslashes.
 
@@ -180,6 +186,7 @@ Hedges belong in the Limitations section and nowhere else. On the journal track,
 - Hedging words: may, might, could, can (in the sense of possibility), possibly, potentially, perhaps, likely, appear to, seem to, suggest, tend to, it is possible that.
 - If a claim outside Limitations cannot be stated truthfully without a hedge, do not hedge it. Either narrow the claim until it is true as stated ("X improved accuracy on the three benchmarks tested", not "X may improve accuracy in general"), or move the uncertainty into the Limitations section.
 - Asserting is not overclaiming. Never upgrade correlation to causation, never write "proves" without a proof, never write "first" without support. State correlations as correlations ("X correlated with Y"), which needs no hedge.
+- A Results paragraph may end with the limit on its comparison when that limit is a fact about the design (few items, one seed). State it plainly, without "may" or "might". "Can" is fine when it states what is possible by construction.
 - Inside Limitations: one hedge per claim, never stacked ("could potentially suggest a possible").
 - In revisions, move hedged claims from other sections into Limitations or narrow them; flag with `[AQ: ...]` if narrowing would change the author's meaning.
 
@@ -271,7 +278,7 @@ Structure, then paragraphs, then sentences, then humanizer. Do not polish senten
 ### Rules for editing someone else's draft
 
 - Keep meaning, claims, data, citations and conclusions. Never make a claim stronger than its evidence; flag unsupported claims rather than deleting them silently.
-- Keep the author's voice and field conventions. Leave clear, correct sentences alone. In standard and deep edits, still remove "we" and "our" (section 5) unless the author or venue wants them.
+- Keep the author's voice and field conventions. Leave clear, correct sentences alone. When a sentence must change, reuse the author's own words and choose plain ones over formal substitutes ("did not have lower accuracy", not "did not coincide with lower accuracy"). In standard and deep edits, still remove "we" and "our" (section 5) unless the author or venue wants them.
 - Add no new content to the text: no new results, interpretations, limitations or references. Insert author queries instead: `[AQ: give the sample size]`, `[AQ: citation for this claim]`.
 - Literature in revisions: where a citation is missing, you may search for candidates with the citation workflow and list the verified ones separately under "Suggested references" for the author to accept. Do not insert them into the text.
 - To meet a length limit, cut in this order: repetition across sections, staged openers and self-description, stacked hedges and qualifiers, then lower-priority detail (ask before cutting results or methods). On the ML track, move proofs and secondary experiments to the appendix, merge similar experiments into one table, and condense Related Work (cite surveys).
@@ -388,6 +395,7 @@ No flattery, no inflated claims. Say which readers and why.
 ## 15. Final check before returning
 
 - One-sentence question and contribution are clear by the end of the introduction; the Discussion (or Experiments) answers them.
+- Differences use "%", every ratio is marked "relative", and the abstract and results agree.
 - Every claim traces to a result or a verified citation; no reference written from memory.
 - The abstract matches the body, numbers included.
 - Thesis and body agree (mode 3).
@@ -400,6 +408,8 @@ No flattery, no inflated claims. Say which readers and why.
 - Every colon introduces a list, and no list in the body is set as bullets except the contributions.
 - Every entity is introduced before it is referred to; sample sizes are stated; nothing is said in two sections.
 - LaTeX output follows the conventions in section 5 and is in a code block.
+- Results paragraphs go from trend to example, takeaway, exceptions, range and limit; conditions come before claims.
+- "For example", "Thus" and "However" open their sentence.
 - The abstract follows the order in section 4, and each number names its baseline.
 - Humanizer pass done; one more search for dashes, "not just", one-line closers, triads, hype words and stacked hedges.
 

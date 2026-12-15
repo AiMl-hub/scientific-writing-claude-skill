@@ -10,6 +10,7 @@ This reference compiles writing advice from prominent ML researchers including N
 - [Time Allocation](#time-allocation)
 - [Abstract Writing Formula](#abstract-writing-formula)
 - [Introduction Structure](#introduction-structure)
+- [Results Paragraph Formula](#results-paragraph-formula)
 - [Sentence-Level Clarity](#sentence-level-clarity)
 - [Word Choice and Precision](#word-choice-and-precision)
 - [Mathematical Writing](#mathematical-writing)
@@ -84,7 +85,7 @@ capture [what is missing].
 that [what it does].
 [How it works] Training combines [A] and [B] with [key design choice].
 [Main result] On [held-out setting], [method] increased [metric] by
-[VALUE?]% relative to [baseline].
+[VALUE?]% over [baseline] (or [VALUE?]% relative to it).
 [Further result] Additionally, [component] reduced [metric] by [VALUE?]%
 compared with [second baseline].
 [Implication] These results suggest that [claim within the evidence].
@@ -161,6 +162,31 @@ The context sentence must name the setting of this problem and lead directly to 
 - Studying the problem of X (not a contribution)
 - Providing extensive experiments (too vague)
 - Making several contributions to the field (says nothing)
+
+---
+
+## Results Paragraph Formula
+
+One paragraph per table or figure, in this order. SKILL.md section 4 explains each move.
+
+```
+[Pointer] Table~\ref{tab:x} breaks down the [evaluation set] results by [factor].
+[Trend] Every [group of systems] [finding] on [condition], the [what sets this
+condition apart].
+[Example] For example, with [model], [method] reached [metric] of
+$[VALUE?] \pm [SD?]$\% on [condition A], compared with
+$[VALUE?] \pm [SD?]$\% on [condition B].
+[Takeaway] Thus, [items with more of the factor] did not have [lower/higher]
+[metric].
+[Exceptions] [Condition B] had the lowest [metric] for [systems], whereas with
+[other model], [systems] had their lowest [metric] on [condition C].
+[Range] Adding [component] raised [metric] at every [level] for all [n = ?]
+models, by [VALUE?]\% to [VALUE?]\%.
+[Limit] Each [level] covers only [n = ?] [items], so a single unusual [item] can
+shift the score of its [level].
+```
+
+The labels and line breaks are for planning only. Check every ranking and range against the table before returning the paragraph.
 
 ---
 
