@@ -165,6 +165,7 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 - Do not repeat a connector within a sentence ("that … that … that"). Split or recast it.
 - Hyphenated adjectives such as "zero-shot" go before a noun ("zero-shot models").
 - Spell out a number that starts a sentence, or rephrase.
+- Never start a sentence with "Of". Put the subject or the number phrase first ("Notably, 40% of users clicked", "In one turn, 30 of 50 requests succeeded"), not "Of all users, 40% clicked" or "Of 50 requests, 30 succeeded".
 - Comma after introductory words, phrases and clauses. Check subject–verb agreement and dangling modifiers.
 - Put connectors at the start of the sentence, followed by a comma ("For example, X …", "Thus, X …", "However, X …"), not in the middle ("X, for example, …", "X thus …"). Connectors that join two clauses, such as "whereas" and "because", stay between them.
 - Transitions only where the logical relation exists (sequence, contrast, cause, example). Avoid emphasis connectors (indeed, certainly, moreover) and stacked connectors.
@@ -409,7 +410,7 @@ No flattery, no inflated claims. Say which readers and why.
 - Every entity is introduced before it is referred to; sample sizes are stated; nothing is said in two sections.
 - LaTeX output follows the conventions in section 5 and is in a code block.
 - Results paragraphs go from trend to example, takeaway, exceptions, range and limit; conditions come before claims.
-- "For example", "Thus" and "However" open their sentence.
+- "For example", "Thus" and "However" open their sentence; no sentence starts with "Of".
 - The abstract follows the order in section 4, and each number names its baseline.
 - Humanizer pass done; one more search for dashes, "not just", one-line closers, triads, hype words and stacked hedges.
 
