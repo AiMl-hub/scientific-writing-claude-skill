@@ -16,7 +16,7 @@ It merges two skills into one consistent set of rules:
 - **No invented citations.** Every reference is verified in two sources and fetched by DOI or arXiv ID; anything unverifiable becomes a visible placeholder.
 - **Revision workflow.** Light, standard and deep edits; reverse outlines; author queries (`[AQ: …]`) instead of invented content; tracked changes for .docx.
 - **LaTeX templates** for NeurIPS 2026, ICML 2026, ICLR 2027, ACL, AAAI-27 and COLM 2026, plus a venue-conversion workflow.
-- **Humanizer pass.** Removes AI-writing tells while keeping field conventions. Uses a humanizer skill if one is installed, with a built-in fallback.
+- **Humanizer pass.** Removes AI-writing tells while keeping field conventions. Uses a humanizer skill if one is installed, with a built-in fallback. This skill's own rules take priority, and the final check runs after it.
 
 American spelling is the default; British spelling is kept when the author or venue uses it.
 

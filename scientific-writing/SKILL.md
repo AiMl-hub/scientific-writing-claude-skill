@@ -216,11 +216,19 @@ Skeletons, not text to paste. Fill every slot with a specific fact; if a skeleto
 - Limitation: "Because X, these results may not apply to Y."
 - Future work: name the specific experiment, population or measurement.
 
-## 8. Humanizer pass (always run last)
+## 8. Humanizer pass (run before the final check)
+
+**This skill's rules win.** Where a humanizer suggestion conflicts with sections 3 to 7, the LaTeX conventions or wording the author restored or approved, reject the suggestion. The humanizer only removes AI tells; it does not set style. The final check (section 15) always runs after it and has the last word.
 
 Run the humanizer skill if installed (embedded mode: return only the final text), with these overrides.
 
 **Keep:**
+- The order of moves in the abstract and in results paragraphs, including "Table X breaks down …" as an opener.
+- Connectors at the start of the sentence ("However,", "Consequently,", "For example,", "Thus,"), and "Notably," inside a paragraph.
+- "To test whether X, we …", the subject order in section 5 and the author's "we" sentences.
+- "%" and "relative", mean and spread formats, percentage bases, and the model name at the end of example sentences.
+- Repeated terms for the same concept. Never swap in a synonym for variety.
+- Sentences the author restored or approved. Other sentences may change only to remove an AI tell.
 - Passive voice in Methods when the actor is obvious and no active subject fits.
 - Hedges inside the Limitations section, and the abstract's implication sentence with its one "suggest" (section 6); remove hedges everywhere else.
 - "Novel" and "new" to describe a contribution, and "highlight" as a verb at most once per paper (never as a paragraph opener).
@@ -241,7 +249,7 @@ Run the humanizer skill if installed (embedded mode: return only the final text)
 - Em and en dashes used as connectors (keep en dashes in numeric ranges if the style requires them).
 - Empty self-description and chat residue.
 
-If humanizer is not installed, apply the lists above plus: no staged openers, no rhetorical questions as section openers, no bold labels inside prose, no repeated sentence openings, varied sentence length.
+If humanizer is not installed, apply the lists above plus: no staged openers, no rhetorical questions as section openers, no bold labels inside prose, varied sentence length. Vary sentence openings only where no rule above fixes them.
 
 ## 9. What reviewers look for
 
@@ -277,11 +285,11 @@ Read the whole draft once without changing anything. Write, for yourself, one se
 
 **Sentence level.** Sections 5 and 6. Consistent terms, abbreviations, units and tense.
 
-**Humanizer.** Section 8, last.
+**Humanizer.** Section 8, then the final check (section 15).
 
 ### Step 3: Edit in the same order
 
-Structure, then paragraphs, then sentences, then humanizer. Do not polish sentences a structural change will cut. In a deep edit with large structural changes, show the reverse outline and proposed order first and get agreement.
+Structure, then paragraphs, then sentences, then humanizer, then the final check (section 15). Do not polish sentences a structural change will cut. In a deep edit with large structural changes, show the reverse outline and proposed order first and get agreement.
 
 ### Rules for editing someone else's draft
 
@@ -402,6 +410,9 @@ No flattery, no inflated claims. Say which readers and why.
 
 ## 15. Final check before returning
 
+Run this check last, after the humanizer pass, on the exact text to be returned. Compare that text with the version from before the humanizer pass. Where the humanizer broke a rule below or changed a number, a term, a citation or wording the author restored or approved, put it back. Do not run the humanizer again afterwards.
+
+- Humanizer pass already done; no dashes as connectors, "not just", one-line closers, triads, hype words or stacked hedges remain.
 - One-sentence question and contribution are clear by the end of the introduction; the Discussion (or Experiments) answers them.
 - Differences use "%", every ratio is marked "relative", and the abstract and results agree.
 - Every claim traces to a result or a verified citation; no reference written from memory.
@@ -420,13 +431,12 @@ No flattery, no inflated claims. Say which readers and why.
 - "For example", "Thus" and "However" open their sentence; no sentence starts with "Of".
 - No content word is repeated within a sentence, no scope is restated from the previous sentence, and every percentage has a clear base.
 - The abstract follows the order in section 4, and each number names its baseline.
-- Humanizer pass done; one more search for dashes, "not just", one-line closers, triads, hype words and stacked hedges.
 
 ## What to return
 
 - **Draft:** the text (or the LaTeX project), assumptions about framing at the top, then placeholders and open questions.
 - **Revise:** section 10's list.
-- **Humanize only:** the final text only, unless the user asks for the list of tells.
+- **Humanize only:** the final text only, after the same final check, unless the user asks for the list of tells.
 - **Cover letter / rebuttal:** the letter, ready to send, with placeholders marked.
 - **ML venue work:** the compiled project or the changed files, plus anything the checklist still needs from the author.
 
