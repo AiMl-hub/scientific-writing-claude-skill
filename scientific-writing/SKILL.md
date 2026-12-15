@@ -102,7 +102,7 @@ Write one paragraph that moves from problem to evidence, on both tracks, in this
 10. **Implication**: one sentence that stays within the evidence ("These results suggest that …").
 11. **Release**: code and data availability, only if the author confirms it.
 
-Merge or drop moves that do not apply (a theory paper has no participants), but keep the order. Give each sentence one job. Every number names its baseline. Define abbreviations at first use. Use connectors (However, Consequently, Additionally) only where the relation holds. Use no colons and no bullets. On the journal track, state the aim in move 5 and follow any structured-abstract headings the journal requires. The context sentence must lead directly to the problem; delete it if it could open any paper in the field ("Large language models have achieved remarkable success…"). Skeleton: references/writing-guide.md.
+Merge or drop moves that do not apply (a theory paper has no participants), but keep the order. Give each sentence one job. Every number names its baseline. Define abbreviations at first use. Use connectors (However, Consequently, Additionally) only where the relation holds. Use no bullets, and a colon only before a list. On the journal track, state the aim in move 5 and follow any structured-abstract headings the journal requires. The context sentence must lead directly to the problem; delete it if it could open any paper in the field ("Large language models have achieved remarkable success…"). Skeleton: references/writing-guide.md.
 
 **Introduction.** A funnel on both tracks:
 1. Importance, with a specific fact ("X causes N% of Y", not "X has received considerable attention").
@@ -164,7 +164,7 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 - Avoid time words that will date, such as "current", "recent" or "to date"; give the year or name the work.
 - Pick the precise verb, not the grander one: "use" is often right, and "employ"/"utilize" are not default substitutes for it.
 - Define each abbreviation once at first use. One term for one thing; never vary terms for style. For a full paper or a multi-section edit, keep a short list of the chosen terms (method, components, data, participant groups), replace every variant, and reuse the author's list if there is one. State assumptions formally before theorems and give intuition alongside proofs.
-- Avoid colons. The only permitted use is to introduce a list ("The evaluation covers three models: A, B and C"), and a sentence without one is better when it reads as well. Never use one to join clauses or to set up an explanation, result or punchline; use a period, "because", "that is" or a new sentence. This covers titles, headings, captions and abstracts too. Leave colons in ratios, times, code, equations, quotations and the titles of cited works.
+- Use a colon to introduce a list; this use is encouraged ("The evaluation covers three models: A, B and C", "The study addresses two questions: (1) … and (2) …"). Colons are discouraged everywhere else. Do not use one to join clauses or to set up an explanation, result or punchline; use a period, "because", "that is" or a new sentence. This covers titles, headings, captions and abstracts too. Leave colons in ratios, times, code, equations, quotations and the titles of cited works.
 - No numbered or bulleted lists in the body; run items inline as (1) …, (2) …, (3) …. The contribution list is the exception.
 - Do not repeat a content word within a sentence, and drop a scope the previous sentence already gives ("Re-running the failed requests left 20% unresolved", not "Re-running the failed requests left 20% of all requests failed"). Keep the base of a percentage when it would otherwise be read against the wrong total ("left 20% of the 50 requests unresolved").
 - Do not repeat a connector within a sentence ("that … that … that"). Split or recast it.
@@ -206,7 +206,7 @@ Skeletons, not text to paste. Fill every slot with a specific fact; if a skeleto
 - Gap: "However, X has not been measured in Y." / "Existing studies focus on X and do not examine Y."
 - Controversy: "There is no consensus on X. A reported Y, whereas B reported Z."
 - Own result, early in the introduction: "In this paper, we run X on N requests from a user study and find that it succeeded on only M% of them." Say who ran what; a study does not "demonstrate" a result obtained later on its data.
-- Aim: "To test whether X, we …" / "This study addresses two questions, (1) … and (2) …"
+- Aim: "To test whether X, we …" / "This study addresses two questions: (1) … and (2) …"
 - Contribution (ML): "Introducing X, a Y that reduces Z by N% on W." (bullet) / "This paper introduces X, a Y that …" (prose)
 - Method rationale: "A longitudinal design captures X."
 - Results: "X correlated positively with Y (r = , p = )." / "X did not differ between groups (statistics)."
@@ -227,6 +227,7 @@ Run the humanizer skill if installed (embedded mode: return only the final text)
 - Connectors at the start of the sentence ("However,", "Consequently,", "For example,", "Thus,"), and "Notably," inside a paragraph.
 - "To test whether X, we …", the subject order in section 5 and the author's "we" sentences.
 - "%" and "relative", mean and spread formats, percentage bases, and the model name at the end of example sentences.
+- Colons that introduce a list.
 - Repeated terms for the same concept. Never swap in a synonym for variety.
 - Sentences the author restored or approved. Other sentences may change only to remove an AI tell.
 - Passive voice in Methods when the actor is obvious and no active subject fits.
@@ -424,7 +425,7 @@ Run this check last, after the humanizer pass, on the exact text to be returned.
 - No invented data or references; all placeholders listed.
 - No hedging words outside the Limitations section, except one "suggest" in the abstract's implication sentence.
 - Subjects follow the order in section 5 (framework name, "this paper", then "we"); experiments open with "To test whether …, we …"; the author's existing "we" sentences are not rewritten only to remove it; no passive verb where an active subject fits.
-- Every colon introduces a list, and no list in the body is set as bullets except the contributions.
+- Lists are introduced with a colon, no colon is used for anything else, and no list in the body is set as bullets except the contributions.
 - Every entity is introduced before it is referred to; sample sizes are stated; nothing is said in two sections.
 - LaTeX output follows the conventions in section 5 and is in a code block.
 - Results paragraphs go from trend to example, takeaway, exceptions and range; the example sentence names its model at the end; limits on comparisons are in Limitations.

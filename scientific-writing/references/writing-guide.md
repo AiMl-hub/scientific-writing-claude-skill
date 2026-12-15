@@ -98,7 +98,7 @@ The labels and line breaks are for planning only. The finished abstract is conti
 
 - The order holds, and each sentence has one job.
 - Every number has a metric, an evaluation setting and a baseline.
-- There are no colons, bullets or citations.
+- There are no bullets or citations, and colons appear only before lists.
 - Results are in the past tense.
 - "Suggest" appears at most once, in the implication sentence.
 - The release sentence is there only if the author confirmed it.
