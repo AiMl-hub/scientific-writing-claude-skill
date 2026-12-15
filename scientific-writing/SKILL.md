@@ -418,6 +418,7 @@ No flattery, no inflated claims. Say which readers and why.
 - LaTeX output follows the conventions in section 5 and is in a code block.
 - Results paragraphs go from trend to example, takeaway, exceptions and range; the example sentence names its model at the end; limits on comparisons are in Limitations.
 - "For example", "Thus" and "However" open their sentence; no sentence starts with "Of".
+- No content word is repeated within a sentence, no scope is restated from the previous sentence, and every percentage has a clear base.
 - The abstract follows the order in section 4, and each number names its baseline.
 - Humanizer pass done; one more search for dashes, "not just", one-line closers, triads, hype words and stacked hedges.
 
