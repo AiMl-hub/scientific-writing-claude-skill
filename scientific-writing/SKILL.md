@@ -90,19 +90,19 @@ Readers meet a paper as title → abstract → introduction → figures → mayb
 
 **Abstract** (write last; must match the paper exactly, numbers included; no citations, no undefined abbreviations, no claims absent from the body).
 Write one paragraph that moves from problem to evidence, on both tracks, in this order:
-1. **Context**: one sentence on the setting, specific to this problem.
-2. **Problem**: what fails ("However, …").
+1. **Context**: one sentence on the setting, specific to this problem. For a named task, say what it does ("[Task] combines X with Y to answer Z"), not how important it is ("a critical task").
+2. **Problem**: what fails, stated directly ("However, X models produce answers with …"). Skip the concession ("While X has shown promise, …").
 3. **Consequence**: what people do or suffer because of it ("Consequently, …").
-4. **Gap**: what existing data, methods or studies miss.
+4. **Gap**: what existing data, methods or studies miss. Credit what they do in the same sentence ("Existing X systems improve A by B, but they use only C").
 5. **What we did**: the study or first contribution ("This paper presents a user study that collects … from N participants"), with its scale (participants, samples, datasets).
-6. **What we introduce**: the named method and what it does ("This paper also introduces X, a Y that …").
-7. **How it works**: the one or two design choices that matter, with the specialist keywords people search for.
-8. **Main result**: the number, the evaluation setting and the comparison ("On held-out X, A increased B by N% over C", or "by N% relative to C" for a ratio; section 5).
+6. **What we introduce**: the named method and what it does ("This paper introduces X, a Y that …"; add "also" if move 5 is present). Say what it does in plain verbs ("retrieves", "combines"); no "proposes a novel", "tailored for" or "leverages".
+7. **How it works**: the one or two design choices that matter, with the specialist keywords people search for and the framework as the subject ("During training, the framework uses X as …").
+8. **Main result**: the number, the evaluation setting and the comparison ("On two X benchmarks, A increased B by N% over C", or "by N% relative to C" for a ratio; section 5).
 9. **Further result**: a second number with its own baseline, if there is one.
-10. **Implication**: one sentence that stays within the evidence ("These results suggest that …").
-11. **Release**: code and data availability, only if the author confirms it.
+10. **Implication**: one sentence that names the finding and what it improves. Write "These results show that …" when the results test the claim directly, and "These results suggest that …" when it reaches beyond what was tested. No promises about impact ("has the potential to", "trustworthy").
+11. **Release**: code and data availability, only if the author confirms it ("The code is available at URL", or "Code and data will be released").
 
-Merge or drop moves that do not apply (a theory paper has no participants), but keep the order. Give each sentence one job. Every number names its baseline. Define abbreviations at first use. Use connectors (However, Consequently, Additionally) only where the relation holds. Use no bullets, and a colon only before a list. On the journal track, state the aim in move 5 and follow any structured-abstract headings the journal requires. The context sentence must lead directly to the problem; delete it if it could open any paper in the field ("Large language models have achieved remarkable success…"). Skeleton: references/writing-guide.md.
+Merge or drop moves that do not apply (a theory paper has no participants), but keep the order. The exception is the consequence, which follows the gap when the gap causes it ("Thus, they lose …"). Open the result with how many benchmarks, datasets or participants it covers, not with "Comprehensive evaluations demonstrate the effectiveness of …". Give each sentence one job. Every number names its baseline. Define abbreviations at first use. Use connectors (However, Consequently, Additionally) only where the relation holds. Use no bullets, and a colon only before a list. On the journal track, state the aim in move 5 and follow any structured-abstract headings the journal requires. The context sentence must lead directly to the problem; delete it if it could open any paper in the field ("Large language models have achieved remarkable success…"). Skeleton: references/writing-guide.md.
 
 **Introduction.** A funnel on both tracks:
 1. Importance, with a specific fact ("X causes N% of Y", not "X has received considerable attention").
@@ -164,9 +164,10 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 - Avoid time words that will date, such as "current", "recent" or "to date"; give the year or name the work.
 - Pick the precise verb, not the grander one: "use" is often right, and "employ"/"utilize" are not default substitutes for it.
 - Define each abbreviation once at first use. One term for one thing; never vary terms for style. For a full paper or a multi-section edit, keep a short list of the chosen terms (method, components, data, participant groups), replace every variant, and reuse the author's list if there is one. State assumptions formally before theorems and give intuition alongside proofs.
-- Use a colon to introduce a list; this use is encouraged ("The evaluation covers three models: A, B and C", "The study addresses two questions: (1) … and (2) …"). Colons are discouraged everywhere else. Do not use one to join clauses or to set up an explanation, result or punchline; use a period, "because", "that is" or a new sentence. This covers titles, headings, captions and abstracts too. Leave colons in ratios, times, code, equations, quotations and the titles of cited works.
+- Use a colon to introduce a list; this use is encouraged ("The evaluation covers three models: A, B and C", "The study addresses two questions: (1) … and (2) …"). The words before the colon must form a complete clause; a list that is the object of the verb takes none ("the framework retrieves images, reports and captions"). Colons are discouraged everywhere else. Do not use one to join clauses or to set up an explanation, result or punchline; use a period, "because", "that is" or a new sentence. This covers titles, headings, captions and abstracts too. Leave colons in ratios, times, code, equations, quotations and the titles of cited works.
 - No numbered or bulleted lists in the body; run items inline as (1) …, (2) …, (3) …. The contribution list is the exception.
 - Do not repeat a content word within a sentence, and drop a scope the previous sentence already gives ("Re-running the failed requests left 20% unresolved", not "Re-running the failed requests left 20% of all requests failed"). Keep the base of a percentage when it would otherwise be read against the wrong total ("left 20% of the 50 requests unresolved").
+- Keep the author's choice on the comma before "and" in a list, and use it the same way throughout.
 - Do not repeat a connector within a sentence ("that … that … that"). Split or recast it.
 - Hyphenated adjectives such as "zero-shot" go before a noun ("zero-shot models").
 - Spell out a number that starts a sentence, or rephrase.
@@ -188,7 +189,7 @@ Merge or drop moves that do not apply (a theory paper has no participants), but 
 
 ## 6. Hedging: only in the Limitations section
 
-Hedges belong in the Limitations section and nowhere else. On the journal track, that is the limitations paragraph(s) of the Discussion. The only exception is the implication sentence of the abstract, which may use "These results suggest that …" once. Everywhere else (title, abstract, introduction, methods, results, discussion, conclusion, cover letter) state claims as findings.
+Hedges belong in the Limitations section and nowhere else. On the journal track, that is the limitations paragraph(s) of the Discussion. The only exception is the implication sentence of the abstract, which may use "These results suggest that …" once when the claim reaches beyond what was tested (otherwise "show"). Everywhere else (title, abstract, introduction, methods, results, discussion, conclusion, cover letter) state claims as findings.
 
 - Hedging words: may, might, could, can (in the sense of possibility), possibly, potentially, perhaps, likely, appear to, seem to, suggest, tend to, it is possible that.
 - If a claim outside Limitations cannot be stated truthfully without a hedge, do not hedge it. Either narrow the claim until it is true as stated ("X improved accuracy on the three benchmarks tested", not "X may improve accuracy in general"), or move the uncertainty into the Limitations section.
@@ -232,15 +233,15 @@ Run the humanizer skill if installed (embedded mode: return only the final text)
 - Sentences the author restored or approved. Other sentences may change only to remove an AI tell.
 - Passive voice in Methods when the actor is obvious and no active subject fits.
 - Hedges inside the Limitations section, and the abstract's implication sentence with its one "suggest" (section 6); remove hedges everywhere else.
-- "Novel" and "new" to describe a contribution, and "highlight" as a verb at most once per paper (never as a paragraph opener).
+- "New" where it carries information, and "highlight" as a verb at most once per paper (never as a paragraph opener).
 - Technical senses of flagged words: "robust" (robust statistics), "key" (cryptographic key, key residue), "significant" (statistical only).
 - Field-standard headings and the venue's heading case.
 - ML-track contribution bullets and claim-bearing signposts.
 - Citations, numbers, units, equations, symbols, exactly.
 
 **Cut especially hard:**
-- Hype: groundbreaking, crucial, pivotal, paramount, unprecedented, "plays a key role", "sheds light on", "paves the way", "opens new avenues", "a testament to".
-- AI vocabulary: delve, underscore, landscape, intricate, interplay, tapestry, showcase, meticulous, leverage, harness, realm.
+- Hype: groundbreaking, crucial, pivotal, paramount, unprecedented, critical (as praise), novel (say what is new instead), "has the potential to", "shown promise", "plays a key role", "sheds light on", "paves the way", "opens new avenues", "a testament to".
+- AI vocabulary: delve, underscore, landscape, intricate, interplay, tapestry, showcase, meticulous, leverage, harness, realm, "tailored for", "comprehensive evaluations".
 - "Interestingly," and "Importantly," anywhere; "Notably," as a paragraph opener (section 5 allows it inside a paragraph).
 - Not-X-but-Y framing and "not only … but also" when nobody claimed X.
 - Forced triads, especially in abstracts and introductions.
@@ -431,7 +432,7 @@ Run this check last, after the humanizer pass, on the exact text to be returned.
 - Results paragraphs go from trend to example, takeaway, exceptions and range; the example sentence names its model at the end; limits on comparisons are in Limitations.
 - "For example", "Thus" and "However" open their sentence; no sentence starts with "Of".
 - No content word is repeated within a sentence, no scope is restated from the previous sentence, and every percentage has a clear base.
-- The abstract follows the order in section 4, and each number names its baseline.
+- The abstract follows the order in section 4, each number names its setting and baseline, and the implication uses "show" or "suggest" according to what was tested.
 
 ## What to return
 

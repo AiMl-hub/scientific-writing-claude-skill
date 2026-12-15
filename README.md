@@ -11,7 +11,7 @@ It merges two skills into one consistent set of rules:
 
 - **Two venue tracks.** Journals get IMRaD. ML conferences get contribution bullets, standalone Related Work and Limitations, and the venue checklist.
 - **Problem-to-evidence abstracts.** Context, problem, gap, what was done, results with baselines, implication.
-- **Assertive prose.** Hedges (may, could, suggest…) appear only in the Limitations section, apart from one "suggest" in the abstract's closing implication. Colons introduce lists and are avoided elsewhere. Claims elsewhere are narrowed until they are true as stated.
+- **Assertive prose.** Hedges (may, could, suggest…) appear only in the Limitations section, apart from one "suggest" in the abstract's closing implication when the claim goes beyond what was tested. Colons introduce lists and are avoided elsewhere. Claims elsewhere are narrowed until they are true as stated.
 - **The author's voice.** Active sentences with the framework or "this paper" as the subject where possible, and "we" for the authors' own actions. The author's wording stays.
 - **No invented citations.** Every reference is verified in two sources and fetched by DOI or arXiv ID; anything unverifiable becomes a visible placeholder.
 - **Revision workflow.** Light, standard and deep edits; reverse outlines; author queries (`[AQ: …]`) instead of invented content; tracked changes for .docx.

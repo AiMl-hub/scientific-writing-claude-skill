@@ -71,25 +71,28 @@ Studies of reviewer behavior show:
 
 ### Problem-to-Evidence Abstract
 
-One paragraph, usually 8 to 11 sentences, in this order. SKILL.md section 4 explains each move.
+One paragraph, usually 8 to 11 sentences (fewer when moves are dropped), in this order. SKILL.md section 4 explains each move.
 
 ```
 [Context] X is widely used for [task].
+  (named task: [Task] combines [A] with [B] to [what it does].)
 [Problem] However, it frequently fails to [specific failure].
 [Consequence] Consequently, users [specific behavior or cost].
 [Gap] Existing [datasets/methods] rely mainly on [assumption] and do not
 capture [what is missing].
+  (with credit: Existing [methods] improve [A] by [B], but they use only [C].
+  Thus, they lose [what is lost].)
 [What was done] This paper presents [study] that collects [data] from
 [n = ?] participants.
-[What is introduced] This paper also introduces [NAME], a [type of method]
+[What is introduced] This paper (also) introduces [NAME], a [type of method]
 that [what it does].
-[How it works] Training combines [A] and [B] with [key design choice].
-[Main result] On [held-out setting], [method] increased [metric] by
+[How it works] During training, the framework uses [A] as [role] for [B].
+[Main result] On [n = ?] [benchmarks or held-out setting], [method] increased [metric] by
 [VALUE?]% over [baseline] (or [VALUE?]% relative to it).
 [Further result] Additionally, [component] reduced [metric] by [VALUE?]%
 compared with [second baseline].
-[Implication] These results suggest that [claim within the evidence].
-[Release] Code and data will be released.
+[Implication] These results show (or suggest) that [finding] improves [outcome].
+[Release] The code is available at [URL]. (or: Code and data will be released.)
 ```
 
 The labels and line breaks are for planning only. The finished abstract is continuous prose.
@@ -100,7 +103,7 @@ The labels and line breaks are for planning only. The finished abstract is conti
 - Every number has a metric, an evaluation setting and a baseline.
 - There are no bullets or citations, and colons appear only before lists.
 - Results are in the past tense.
-- "Suggest" appears at most once, in the implication sentence.
+- The implication uses "show" if the results test the claim directly and "suggest" (once) if it reaches further.
 - The release sentence is there only if the author confirmed it.
 
 ### What to Avoid
@@ -113,6 +116,16 @@ The context sentence must name the setting of this problem and lead directly to 
 - "Large language models have achieved remarkable success..."
 - "Deep learning has revolutionized..."
 - "In recent years, neural networks have..."
+
+**Replace these phrases**:
+
+| Instead of | Write |
+|---|---|
+| "[Task] is a critical task that..." | "[Task] combines X with Y to..." |
+| "While X has shown promise, it struggles with..." | "However, X produces..." |
+| "proposes a novel framework tailored for X, which leverages..." | "introduces a framework for X that retrieves..." |
+| "Comprehensive evaluations demonstrate the effectiveness of..." | "On two benchmarks, the framework improved..." |
+| "Our study has the potential to better support..." | "These results show that X improves..." |
 
 ---
 
